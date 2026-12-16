@@ -1,0 +1,1 @@
+numpy==2.4.6\npandas==2.2.3\nscipy==1.16.3\nscikit-learn==1.6.1\nscikit-image==0.25.2\ntorch==2.14.1+cu130\nrasterio==1.5.2\nfolium==0.20.0\nmatplotlib==3.10.0\nshapely==2.2.0\nasf_search==14.1.2\npy7zr==1.1.4\nkaggle==2.0.2\n
