@@ -46,7 +46,7 @@ Disko Bay scene (40 km x 40 km window): 4,217 detections kept, 339 isolated targ
     # 2. Download a Sentinel-1 IW GRD scene (ASF DAAC), unzip the .SAFE folder
     python run_disko_bay.py --safe path/to/scene.SAFE --lon -51.1 --lat 69.2 --out outputs/run
 
-Model weights and data are not stored in this repo (size). Training the 5 folds takes about 10 to 15 minutes on a Colab T4 GPU.
+Trained weights (5 fold models, normalisation stats, temperature) are attached to the [v1.0 release](https://github.com/mj-codes-web/arctic-sea-ice-sar/releases/tag/v1.0): download `model_weights.zip` and unzip it into a `models/` folder. Training data and Sentinel-1 scenes are not stored in this repo (size). Retraining the 5 folds takes about 10 to 15 minutes on a Colab T4 GPU.
 
 ## Data
 Statoil/C-CORE Iceberg Classifier Challenge (Kaggle). Contains modified Copernicus Sentinel data, retrieved from the ASF DAAC.
