@@ -1,6 +1,6 @@
 # Arctic Iceberg Detection in Sentinel-1 SAR
 
-Detecting icebergs in Sentinel-1 radar imagery with a CNN classifier and a contrast-based detector, with an interactive map.
+Iceberg detection in Sentinel-1 radar imagery. **Targets are found with a rule-based detector** (radiometric calibration, land masking, contrast thresholding); **a CNN ensemble then classifies isolated targets as ship or iceberg**. Results are shown on an interactive map.
 
 **[Live map: Disko Bay, Greenland, 29 Sep 2026](https://mj-codes-web.github.io/arctic-sea-ice-sar/)**
 
@@ -23,6 +23,7 @@ Detecting icebergs in Sentinel-1 radar imagery with a CNN classifier and a contr
 Disko Bay scene (40 km x 40 km window): 4,217 detections kept, 339 isolated targets scored by the classifier, 758 large bright regions excluded.
 
 ## Limitations (please read before trusting the map)
+- This is not a trained detection or segmentation model. The CNN only classifies chips around targets found by the rule-based detector, and it was validated on the Kaggle patches, not on the Disko Bay scene.
 - The classifier answers only "ship or iceberg?" and has no background class. It was trained on one centred target per patch from a different region. On crowded iceberg streams its scores are unreliable, so the map shows them only for isolated targets, labelled experimental.
 - Detection strength on the map is a heuristic (contrast above the local sea level), not a probability.
 - There is no ground truth for the Disko Bay scene, so detection accuracy on it is not measured.
